@@ -1,0 +1,40 @@
+
+
+{"t_ms": 1775716026319, "qname": "google.com", "status": "BADSIG", "cache": "MISS", "ip": null, "latency_ms": 2}
+{"t_ms": 1775716053234, "qname": "google.com", "status": "BADSIG", "cache": "MISS", "ip": null, "latency_ms": 2}
+{"t_ms": 1775716053235, "qname": "google.com", "status": "BADSIG", "cache": "MISS", "ip": null, "latency_ms": 0}
+{"t_ms": 1775716103926, "qname": "google.com", "status": "NOERROR", "cache": "MISS", "ip": "142.250.183.14", "latency_ms": 3}
+{"t_ms": 1775716103926, "qname": "google.com", "status": "NOERROR", "cache": "HIT", "ip": "142.250.183.14", "latency_ms": 0}
+{"t_ms": 1775716139142, "qname": "openai.com", "status": "NOERROR", "cache": "MISS", "ip": "104.18.12.123", "latency_ms": 3}
+{"t_ms": 1775721497461, "qname": "openai.com", "status": "NOERROR", "cache": "MISS", "ip": "104.18.12.123", "latency_ms": 16}
+{"t_ms": 1775721511017, "qname": "google.com", "status": "NOERROR", "cache": "MISS", "ip": "142.250.183.14", "latency_ms": 2}
+{"t_ms": 1775721515629, "qname": "google.comgoogle.com", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 2}
+{"t_ms": 1775725180830, "qname": "google.com", "status": "NOERROR", "cache": "MISS", "ip": "142.250.183.14", "latency_ms": 7}
+{"t_ms": 1775725220191, "qname": "https://mail.google.com/mail/u/0/#inbox", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 9}
+{"t_ms": 1775725303235, "qname": "mail.google.com/mail/", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 6}
+{"t_ms": 1775725320635, "qname": "mail.google.com", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 11}
+{"t_ms": 1775725617005, "qname": "app.joinsuperset.com", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 17}
+{"t_ms": 1775725668888, "qname": "app.joinsuperset.com", "status": "NOERROR", "cache": "MISS", "ip": "166.117.232.208", "latency_ms": 99}
+{"t_ms": 1775725780002, "qname": "app.joinsuperset.com", "status": "NOERROR", "cache": "MISS", "ip": "166.117.232.208", "latency_ms": 39}
+{"t_ms": 1775725904484, "qname": "rcoem.in", "status": "NOERROR", "cache": "MISS", "ip": "3.111.69.250", "latency_ms": 26}
+{"t_ms": 1775725954823, "qname": "github.com", "status": "NOERROR", "cache": "MISS", "ip": "20.207.73.82", "latency_ms": 20}
+{"t_ms": 1775727932736, "qname": "google.com", "status": "NOERROR", "cache": "MISS", "ip": "6.6.6.6", "latency_ms": 3}
+{"t_ms": 1775727932737, "qname": "google.com", "status": "NOERROR", "cache": "HIT", "ip": "6.6.6.6", "latency_ms": 0}
+{"t_ms": 1775728546190, "qname": "python attacks", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 5}
+{"t_ms": 1775728674933, "qname": "python attacks", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 9}
+{"t_ms": 1775728703958, "qname": "dns> google.com", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 11}
+{"t_ms": 1775728723254, "qname": "dns> google.com", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 13}
+{"t_ms": 1775729093883, "qname": "rcoem.in", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 6}
+{"t_ms": 1775729110152, "qname": "rcoem.in", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 5}
+{"t_ms": 1775729116585, "qname": "rcoem.in", "status": "NXDOMAIN", "cache": "MISS", "ip": null, "latency_ms": 3}
+{"t_ms": 1775729164648, "qname": "google.com", "status": "NOERROR", "cache": "MISS", "ip": "6.6.6.6", "latency_ms": 20}
+{"t_ms": 1775729168708, "qname": "google.com", "status": "NOERROR", "cache": "HIT", "ip": "6.6.6.6", "latency_ms": 0}
+{"t_ms": 1775741617942, "qname": "google.com", "status": "NOERROR", "cache": "MISS", "ip": "142.250.183.14", "latency_ms": 5}
+{"t_ms": 1775741855716, "qname": "rcoem.in", "status": "NOERROR", "cache": "MISS", "ip": "3.111.69.250", "latency_ms": 108}
+{"t_ms": 1775741859119, "qname": "rcoem.in", "status": "NOERROR", "cache": "HIT", "ip": "3.111.69.250", "latency_ms": 0}
+{"t_ms": 1775742464124, "qname": "google.com", "status": "NOERROR", "cache": "MISS", "ip": "6.6.6.6", "latency_ms": 165, "mode": "vulnerable", "attacks_blocked_increment": 0}
+{"t_ms": 1775742464125, "qname": "google.com", "status": "NOERROR", "cache": "HIT", "ip": "6.6.6.6", "latency_ms": 0, "mode": "secure", "attacks_blocked_increment": 0}
+{"t_ms": 1775742476653, "qname": "google.com", "status": "NOERROR", "cache": "MISS", "ip": "6.6.6.6", "latency_ms": 164, "mode": "vulnerable", "attacks_blocked_increment": 0}
+{"t_ms": 1775742476815, "qname": "google.com", "status": "BADSIG", "cache": "MISS", "ip": null, "latency_ms": 161, "mode": "secure", "attacks_blocked_increment": 1}
+{"t_ms": 1775742661907, "qname": "chatgpt.com", "status": "NOERROR", "cache": "MISS", "ip": "172.64.155.209", "latency_ms": 155, "mode": "vulnerable", "attacks_blocked_increment": 0}
+{"t_ms": 1775742707205, "qname": "chatgpt.com", "status": "NOERROR", "cache": "HIT", "ip": "172.64.155.209", "latency_ms": 1, "mode": "vulnerable", "attacks_blocked_increment": 0}
